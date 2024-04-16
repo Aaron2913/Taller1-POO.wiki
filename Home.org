@@ -1,0 +1,8 @@
+Taller N1-POO
+La programación orientada a objetos se basa en el concepto de crear un modelo del problema de destino en sus programas. La programación orientada a objetos disminuye los errores y promociona la reutilización del código. 
+ 
+
+ORGANIZADOR GRAFICO POO.
+
+ 
+![Organizador grafico mapa mental proyecto academico creativo colorido](https://github.com/Aaron2913/Taller1-POO/assets/149200543/544d05d1-89d8-4586-ba9a-71386fd16098)
