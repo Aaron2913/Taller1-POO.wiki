@@ -1,3 +1,10 @@
+
+***
+__**Materia : Programacion Orientada a Objetos**__
+
+***
+
+
 **Taller N1-POO**
 
 La programación orientada a objetos se basa en el concepto de crear un modelo del problema de destino en sus programas. La programación orientada a objetos disminuye los errores y promociona la reutilización del código. 
